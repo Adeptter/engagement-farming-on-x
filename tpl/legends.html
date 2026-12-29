@@ -1,0 +1,1172 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>The Letter Archive · __N__ letters, memos & essays</title>
+    <meta
+      name="description"
+      content="__N__ letters, memos and essays from __NL__ legends of money and AI. Free. Every link opens the original source."
+    />
+    <meta property="og:title" content="The Letter Archive" />
+    <meta
+      property="og:description"
+      content="__N__ letters, memos & essays from __NL__ legends of money and AI. Free."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --k: #000;
+        --ink: #181818;
+        --mut: #6d6d6d;
+        --ash: #9a9a9a;
+        --line: #e2e2e2;
+        --w: #fff;
+        --ease: cubic-bezier(0.19, 1, 0.22, 1);
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html {
+        scroll-behavior: smooth;
+        -webkit-text-size-adjust: 100%;
+      }
+      body {
+        background: var(--w);
+        color: var(--k);
+        font:
+          400 15px/1.5 "Inter Tight",
+          system-ui,
+          sans-serif;
+        -webkit-font-smoothing: antialiased;
+        overflow-x: hidden;
+      }
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+      button {
+        font: inherit;
+        color: inherit;
+        cursor: pointer;
+      }
+      .lab {
+        font-size: 11px;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        font-weight: 400;
+      }
+      .wrap {
+        max-width: 1400px;
+        margin: 0 auto;
+        padding: 0 clamp(16px, 3vw, 40px);
+      }
+      /* hero */
+      .hero {
+        position: relative;
+        min-height: 100svh;
+        color: #fff;
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+        background: #0a0c07;
+      }
+      .fluid {
+        position: absolute;
+        inset: 0;
+        overflow: hidden;
+      }
+      .fluid i {
+        position: absolute;
+        border-radius: 50%;
+        filter: blur(80px);
+        mix-blend-mode: screen;
+        will-change: transform;
+        animation: drift 26s ease-in-out infinite alternate;
+      }
+      .fluid .a {
+        width: 70vmax;
+        height: 70vmax;
+        left: -20vmax;
+        top: -25vmax;
+        background: #3f6b3a;
+      }
+      .fluid .b {
+        width: 60vmax;
+        height: 60vmax;
+        right: -15vmax;
+        top: -10vmax;
+        background: #c58a36;
+        animation-duration: 31s;
+        animation-delay: -8s;
+      }
+      .fluid .c {
+        width: 65vmax;
+        height: 65vmax;
+        left: 15vmax;
+        bottom: -35vmax;
+        background: #6b1611;
+        animation-duration: 36s;
+        animation-delay: -14s;
+      }
+      .fluid .d {
+        width: 34vmax;
+        height: 34vmax;
+        left: 38vmax;
+        top: 6vmax;
+        background: #d8d3a8;
+        opacity: 0.55;
+        animation-duration: 22s;
+        animation-delay: -4s;
+      }
+      .fluid .e {
+        width: 40vmax;
+        height: 40vmax;
+        right: 5vmax;
+        bottom: -10vmax;
+        background: #1f4a3f;
+        animation-duration: 28s;
+      }
+      @keyframes drift {
+        0% {
+          transform: translate3d(0, 0, 0) scale(1);
+        }
+        50% {
+          transform: translate3d(6vmax, -4vmax, 0) scale(1.15);
+        }
+        100% {
+          transform: translate3d(-5vmax, 5vmax, 0) scale(0.92);
+        }
+      }
+      .lens {
+        position: absolute;
+        left: 50%;
+        top: 46%;
+        width: min(92vmin, 900px);
+        aspect-ratio: 1;
+        border-radius: 50%;
+        transform: translate(-50%, -50%);
+        border: 1px solid rgba(255, 255, 255, 0.28);
+        backdrop-filter: blur(14px) saturate(1.7) hue-rotate(-18deg)
+          brightness(1.08);
+        -webkit-backdrop-filter: blur(14px) saturate(1.7) hue-rotate(-18deg)
+          brightness(1.08);
+        background:
+          radial-gradient(
+            circle at 30% 25%,
+            rgba(255, 255, 255, 0.22),
+            rgba(255, 255, 255, 0) 45%
+          ),
+          radial-gradient(
+            circle at 70% 80%,
+            rgba(0, 0, 0, 0.35),
+            rgba(0, 0, 0, 0) 55%
+          );
+        animation: breathe 14s ease-in-out infinite alternate;
+      }
+      @keyframes breathe {
+        to {
+          transform: translate(-48%, -52%) scale(1.06);
+        }
+      }
+      .grain {
+        position: absolute;
+        inset: 0;
+        opacity: 0.22;
+        mix-blend-mode: overlay;
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      }
+      .shade {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          180deg,
+          rgba(0, 0, 0, 0.28),
+          rgba(0, 0, 0, 0) 30%,
+          rgba(0, 0, 0, 0.15) 60%,
+          rgba(0, 0, 0, 0.62)
+        );
+      }
+      nav {
+        position: relative;
+        z-index: 4;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 22px clamp(16px, 3vw, 40px);
+      }
+      nav .r {
+        display: flex;
+        gap: 26px;
+      }
+      nav a {
+        opacity: 0.85;
+        transition: opacity 0.6s var(--ease);
+      }
+      nav a:hover {
+        opacity: 1;
+      }
+      .float {
+        position: absolute;
+        inset: 0;
+        z-index: 2;
+        pointer-events: none;
+      }
+      .fc {
+        position: absolute;
+        width: var(--w);
+        transform: rotate(var(--rot));
+        animation: bob var(--d) ease-in-out infinite alternate;
+        animation-delay: var(--dl);
+        filter: drop-shadow(0 30px 40px rgba(0, 0, 0, 0.45));
+        opacity: 0;
+        transition: opacity 1.6s var(--ease);
+      }
+      .ready .fc {
+        opacity: 1;
+      }
+      .fc .cv {
+        transform: perspective(900px) rotateY(var(--ry)) rotateX(6deg);
+      }
+      @keyframes bob {
+        from {
+          translate: 0 -14px;
+        }
+        to {
+          translate: 0 16px;
+        }
+      }
+      .hgrid {
+        position: relative;
+        z-index: 3;
+        flex: 1;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) 400px;
+        gap: clamp(20px, 4vw, 60px);
+        align-items: end;
+        padding: 0 clamp(16px, 3vw, 40px) clamp(22px, 4vw, 44px);
+      }
+      .kick {
+        display: flex;
+        gap: 12px;
+        align-items: center;
+        margin-bottom: 22px;
+      }
+      .kick::before {
+        content: "";
+        width: 34px;
+        height: 1px;
+        background: #fff;
+      }
+      h1 {
+        font-weight: 400;
+        font-size: clamp(58px, 11.2vw, 186px);
+        line-height: 0.8;
+        letter-spacing: -0.045em;
+      }
+      h1 span {
+        display: block;
+        overflow: hidden;
+        padding-bottom: 0.12em;
+        margin-bottom: -0.12em;
+      }
+      h1 span b {
+        display: block;
+        font-weight: 400;
+        transform: translateY(105%);
+        transition: transform 1.25s var(--ease);
+      }
+      h1 span:nth-child(2) b {
+        transition-delay: 0.09s;
+      }
+      h1 span:nth-child(3) b {
+        transition-delay: 0.18s;
+      }
+      .ready h1 span b {
+        transform: none;
+      }
+      h1 em {
+        font-family: "Instrument Serif", serif;
+        font-style: italic;
+        letter-spacing: -0.03em;
+      }
+      .sub {
+        font-weight: 300;
+        font-size: clamp(17px, 1.75vw, 26px);
+        line-height: 1.32;
+        max-width: 640px;
+        margin-top: 26px;
+        opacity: 0.94;
+      }
+      .hstats {
+        display: flex;
+        gap: 28px;
+        margin-top: 26px;
+        flex-wrap: wrap;
+      }
+      .hstats b {
+        font-weight: 600;
+        margin-right: 6px;
+      }
+      /* gate */
+      #gate {
+        background: rgba(8, 8, 8, 0.46);
+        backdrop-filter: blur(26px) saturate(1.3);
+        -webkit-backdrop-filter: blur(26px) saturate(1.3);
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        padding: 26px;
+        color: #fff;
+        align-self: center;
+      }
+      #gate.pulse {
+        animation: pulse 1.2s var(--ease);
+      }
+      @keyframes pulse {
+        30% {
+          border-color: #fff;
+          background: rgba(255, 255, 255, 0.14);
+        }
+      }
+      .g-head {
+        display: flex;
+        justify-content: space-between;
+        font-size: 11px;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+      }
+      .g-bar {
+        height: 1px;
+        background: rgba(255, 255, 255, 0.25);
+        margin: 14px 0 24px;
+      }
+      .g-bar i {
+        display: block;
+        height: 1px;
+        background: #fff;
+        transition: width 1.2s var(--ease);
+      }
+      #gate h3 {
+        font-weight: 400;
+        font-size: 34px;
+        line-height: 1;
+        letter-spacing: -0.03em;
+        margin-bottom: 10px;
+      }
+      #gate p {
+        font-weight: 300;
+        font-size: 15px;
+        line-height: 1.45;
+        opacity: 0.85;
+        margin-bottom: 20px;
+      }
+      .g-open,
+      .g-go {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+        border-radius: 75px;
+        padding: 15px 22px;
+        font-size: 14px;
+        transition:
+          background 0.8s var(--ease),
+          color 0.8s var(--ease),
+          transform 0.8s var(--ease);
+      }
+      .g-open {
+        border: 1px solid rgba(255, 255, 255, 0.45);
+      }
+      .g-open:hover {
+        background: rgba(255, 255, 255, 0.12);
+      }
+      #gate label {
+        display: block;
+        font-size: 11px;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        margin: 22px 0 4px;
+        opacity: 0.8;
+      }
+      #gate input {
+        width: 100%;
+        background: transparent;
+        border: 0;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+        color: #fff;
+        font:
+          300 17px/1 "Inter Tight",
+          sans-serif;
+        padding: 12px 0;
+        outline: none;
+        border-radius: 0;
+      }
+      #gate input::placeholder {
+        color: rgba(255, 255, 255, 0.45);
+      }
+      #gate input:focus {
+        border-color: #fff;
+      }
+      .g-go {
+        background: #fff;
+        color: #000;
+        border: 0;
+        margin-top: 20px;
+        font-weight: 500;
+      }
+      .g-go:hover {
+        transform: translateY(-2px);
+      }
+      .g-go[disabled] {
+        opacity: 0.35;
+        cursor: not-allowed;
+        transform: none;
+      }
+      .g-err {
+        font-size: 13px;
+        color: #ffc9bd;
+        min-height: 20px;
+        margin-top: 10px;
+      }
+      .g-fine {
+        font-size: 11px;
+        line-height: 1.5;
+        opacity: 0.6;
+        border-top: 1px solid rgba(255, 255, 255, 0.2);
+        padding-top: 14px;
+        margin-top: 6px;
+      }
+      /* marquee */
+      .mq {
+        border-bottom: 1px solid var(--line);
+        overflow: hidden;
+        white-space: nowrap;
+        padding: 18px 0;
+      }
+      .mq div {
+        display: inline-block;
+        animation: mq 70s linear infinite;
+        font-weight: 300;
+        font-size: clamp(26px, 3.4vw, 54px);
+        letter-spacing: -0.03em;
+      }
+      .mq span {
+        margin: 0 0.5em;
+      }
+      .mq span:nth-child(even) {
+        font-family: "Instrument Serif", serif;
+        font-style: italic;
+        color: var(--ash);
+      }
+      @keyframes mq {
+        to {
+          transform: translateX(-50%);
+        }
+      }
+      /* sections */
+      section {
+        padding: clamp(60px, 9vw, 130px) 0 0;
+      }
+      .shead {
+        display: grid;
+        grid-template-columns: 200px 1fr;
+        gap: 20px;
+        align-items: start;
+        margin-bottom: clamp(30px, 5vw, 64px);
+      }
+      .shead h2 {
+        font-weight: 300;
+        font-size: clamp(32px, 5.4vw, 78px);
+        line-height: 1.04;
+        letter-spacing: -0.035em;
+        max-width: 1100px;
+      }
+      .shead h2 em {
+        font-family: "Instrument Serif", serif;
+        font-style: italic;
+      }
+      .rv {
+        opacity: 0;
+        transform: translateY(34px);
+        transition:
+          opacity 1.25s var(--ease),
+          transform 1.25s var(--ease);
+      }
+      .rv.in {
+        opacity: 1;
+        transform: none;
+      }
+      .feat {
+        display: grid;
+        grid-template-columns: repeat(6, 1fr);
+        gap: clamp(10px, 1.6vw, 24px);
+      }
+      .tile {
+        display: block;
+        position: relative;
+      }
+      .tile .cv {
+        transition: transform 1s var(--ease);
+      }
+      .tile:hover .cv {
+        transform: translateY(-8px);
+      }
+      .tile .n {
+        display: block;
+        margin-top: 12px;
+        font-size: 14px;
+        line-height: 1.25;
+        font-weight: 500;
+        letter-spacing: -0.01em;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+      }
+      .tile .m {
+        display: block;
+        font-size: 11px;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: var(--mut);
+        margin-top: 4px;
+      }
+      .tools {
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+        align-items: flex-end;
+        flex-wrap: wrap;
+        margin-bottom: 18px;
+      }
+      .srch {
+        flex: 0 1 420px;
+        border: 0;
+        border-bottom: 1px solid #000;
+        font:
+          300 clamp(18px, 2vw, 26px)/1 "Inter Tight",
+          sans-serif;
+        padding: 10px 0;
+        outline: none;
+        border-radius: 0;
+        background: transparent;
+        min-width: 220px;
+      }
+      .pills {
+        display: flex;
+        gap: 6px;
+        flex-wrap: wrap;
+        margin-bottom: 26px;
+      }
+      .pill {
+        border: 1px solid var(--line);
+        background: #fff;
+        border-radius: 75px;
+        padding: 8px 15px;
+        font-size: 13px;
+        transition:
+          background 0.8s var(--ease),
+          color 0.8s var(--ease),
+          border-color 0.8s var(--ease);
+      }
+      .pill:hover {
+        border-color: #000;
+      }
+      .pill.on {
+        background: #000;
+        color: #fff;
+        border-color: #000;
+      }
+      .pill sup {
+        font-size: 9px;
+        opacity: 0.6;
+        margin-left: 4px;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(6, 1fr);
+        gap: clamp(22px, 2.6vw, 40px) clamp(10px, 1.6vw, 24px);
+      }
+      .lockrow {
+        grid-column: 1/-1;
+        display: none;
+        justify-content: center;
+        margin-top: -140px;
+        position: relative;
+        z-index: 3;
+        padding-bottom: 40px;
+      }
+      body:not(.unl) .lockrow {
+        display: flex;
+      }
+      body:not(.unl) .grid .tile:nth-child(n + 7) {
+        filter: blur(9px);
+        pointer-events: none;
+        user-select: none;
+        opacity: 0.8;
+      }
+      .big {
+        border-radius: 75px;
+        background: #000;
+        color: #fff;
+        border: 0;
+        padding: 18px 30px;
+        font-size: 15px;
+        display: inline-flex;
+        gap: 14px;
+        transition: transform 0.8s var(--ease);
+      }
+      .big:hover {
+        transform: translateY(-3px);
+      }
+      .more {
+        display: flex;
+        justify-content: center;
+        margin-top: 50px;
+      }
+      body:not(.unl) .more {
+        display: none;
+      }
+      /* index */
+      .aus {
+        display: grid;
+        grid-template-columns: repeat(6, 1fr);
+        gap: clamp(10px, 1.6vw, 24px);
+      }
+      .au {
+        position: relative;
+        aspect-ratio: 3/4;
+        overflow: hidden;
+        background: #0d0d0d;
+        color: #fff;
+        border: 0;
+        text-align: left;
+        padding: 0;
+        display: block;
+      }
+      .au img {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: 50% 22%;
+        filter: grayscale(1) contrast(1.08);
+        transform: scale(1.02);
+        transition:
+          transform 1.25s var(--ease),
+          filter 1.25s var(--ease);
+      }
+      .au:hover img {
+        transform: scale(1.09);
+        filter: grayscale(0) contrast(1.02);
+      }
+      .au::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          180deg,
+          rgba(0, 0, 0, 0.35),
+          rgba(0, 0, 0, 0) 28%,
+          rgba(0, 0, 0, 0) 48%,
+          rgba(0, 0, 0, 0.86)
+        );
+      }
+      .au .mono {
+        position: absolute;
+        inset: 0;
+        display: grid;
+        place-items: center;
+        font-family: "Instrument Serif", serif;
+        font-style: italic;
+        font-size: clamp(70px, 9vw, 150px);
+        color: #3a3a3a;
+      }
+      .au .t {
+        position: absolute;
+        left: 14px;
+        right: 14px;
+        top: 12px;
+        z-index: 2;
+        display: flex;
+        justify-content: space-between;
+      }
+      .au .b {
+        position: absolute;
+        left: 14px;
+        right: 14px;
+        bottom: 14px;
+        z-index: 2;
+      }
+      .au .nm {
+        display: block;
+        font-weight: 400;
+        font-size: clamp(18px, 1.9vw, 28px);
+        line-height: 1;
+        letter-spacing: -0.03em;
+      }
+      .au .ro {
+        display: block;
+        margin-top: 7px;
+        opacity: 0.75;
+        font-size: 10px;
+      }
+      .ahead {
+        display: none;
+        grid-template-columns: 120px 1fr;
+        gap: 22px;
+        align-items: end;
+        margin: 0 0 30px;
+        padding-bottom: 26px;
+        border-bottom: 1px solid var(--line);
+      }
+      .ahead.on {
+        display: grid;
+      }
+      .ahead img,
+      .ahead .ph {
+        width: 120px;
+        height: 150px;
+        object-fit: cover;
+        object-position: 50% 22%;
+        filter: grayscale(1) contrast(1.08);
+        background: #0d0d0d;
+      }
+      .ahead h3 {
+        font-weight: 300;
+        font-size: clamp(34px, 5vw, 72px);
+        line-height: 0.95;
+        letter-spacing: -0.04em;
+      }
+      .ahead p {
+        color: var(--mut);
+        margin-top: 10px;
+      }
+      .fc.pt {
+        background: #0d0d0d;
+        aspect-ratio: 3/4;
+        overflow: hidden;
+      }
+      .fc.pt img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: 50% 22%;
+        filter: grayscale(1) contrast(1.1);
+        display: block;
+      }
+      .fc.pt span {
+        position: absolute;
+        left: 8px;
+        bottom: 7px;
+        font-size: 9px;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: #fff;
+        text-shadow: 0 1px 6px #000;
+      }
+      details {
+        margin-top: 14px;
+        color: var(--mut);
+        font-size: 11px;
+        line-height: 1.6;
+      }
+      details summary {
+        cursor: pointer;
+      }
+      /* ref + footer */
+      .ref {
+        background: #000;
+        color: #fff;
+        margin-top: clamp(60px, 9vw, 130px);
+        padding: clamp(40px, 6vw, 90px) 0;
+      }
+      .ref .wrap {
+        display: grid;
+        grid-template-columns: 200px 1fr auto;
+        gap: 20px;
+        align-items: end;
+      }
+      .ref h3 {
+        font-weight: 300;
+        font-size: clamp(28px, 4.2vw, 60px);
+        line-height: 1.05;
+        letter-spacing: -0.035em;
+      }
+      .ref p {
+        color: var(--ash);
+        font-size: 12px;
+        margin-top: 14px;
+        max-width: 560px;
+      }
+      .ref .big {
+        background: #fff;
+        color: #000;
+      }
+      footer {
+        padding: 40px 0 30px;
+      }
+      footer .wm {
+        font-size: clamp(50px, 13.6vw, 225px);
+        line-height: 0.8;
+        letter-spacing: -0.05em;
+        font-weight: 400;
+        white-space: nowrap;
+        margin: 20px 0 0.16em;
+        padding-bottom: 0.08em;
+      }
+      footer p {
+        color: var(--mut);
+        font-size: 12px;
+        max-width: 760px;
+        line-height: 1.6;
+      }
+      @media (max-width: 1100px) {
+        .aus {
+          grid-template-columns: repeat(4, 1fr);
+        }
+        .grid,
+        .feat {
+          grid-template-columns: repeat(4, 1fr);
+        }
+        body:not(.unl) .grid .tile:nth-child(n + 5) {
+          filter: blur(9px);
+          pointer-events: none;
+          opacity: 0.8;
+        }
+      }
+      @media (max-width: 900px) {
+        .hgrid {
+          grid-template-columns: 1fr;
+          align-items: start;
+          padding-top: 8vh;
+        }
+        #gate {
+          align-self: stretch;
+        }
+        .shead,
+        .ref .wrap {
+          grid-template-columns: 1fr;
+        }
+        .fc.hm {
+          display: none;
+        }
+        .fc {
+          opacity: 0 !important;
+        }
+        .ready .fc:not(.hm) {
+          opacity: 0.55 !important;
+          scale: 0.7;
+        }
+        nav .r a:not(:last-child) {
+          display: none;
+        }
+        .lens {
+          top: 30%;
+        }
+      }
+      @media (max-width: 620px) {
+        .aus {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        .grid,
+        .feat {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        body:not(.unl) .grid .tile:nth-child(n + 3) {
+          filter: blur(9px);
+          pointer-events: none;
+          opacity: 0.8;
+        }
+        .feat .tile:nth-child(n + 5) {
+          display: none;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          animation: none !important;
+          transition: none !important;
+        }
+        .rv {
+          opacity: 1;
+          transform: none;
+        }
+        h1 span b {
+          transform: none;
+        }
+        .fc {
+          opacity: 1;
+        }
+      }
+      /*COVERS*/
+    </style>
+  </head>
+  <body>
+    <header class="hero">
+      <div class="fluid">
+        <i class="a"></i><i class="b"></i><i class="c"></i><i class="d"></i
+        ><i class="e"></i>
+        <div class="lens"></div>
+        <div class="grain"></div>
+        <div class="shade"></div>
+      </div>
+      <div class="float" id="float"></div>
+      <nav class="lab">
+        <a href="#"><b style="font-weight: 600">Letter</b> Archive</a>
+        <div class="r">
+          <a href="#start">Start here</a><a href="#collection">Collection</a
+          ><a href="#authors">Authors</a
+          ><a href="#gate">Access ↗</a>
+        </div>
+      </nav>
+      <div class="hgrid">
+        <div>
+          <div class="kick lab">Free · primary sources only</div>
+          <h1>
+            <span><b>Letters,</b></span
+            ><span
+              ><b><em>indexed.</em></b></span
+            >
+          </h1>
+          <p class="sub">
+            __N__ letters, memos and essays from __NL__ legends of money and AI.
+            Every Buffett letter since 1977, Howard Marks, Jamie Dimon, Paul
+            Graham, Sam Altman, Vitalik, Satoshi. One page.
+          </p>
+          <div class="hstats lab">
+            <span><b>__N__</b>documents</span><span><b>__NL__</b>authors</span
+            ><span><b>1977–2026</b></span
+            ><span><b>$0</b>no account</span>
+          </div>
+        </div>
+        <aside id="gate" aria-label="Unlock"></aside>
+      </div>
+    </header>
+    <div class="mq" aria-hidden="true"><div id="mq"></div></div>
+    <section id="start">
+      <div class="wrap">
+        <div class="shead rv">
+          <span class="lab">(01) Start here</span>
+          <h2>Six documents worth a <em>whole MBA.</em> Read these first.</h2>
+        </div>
+        <div class="feat rv" id="feat"></div>
+      </div>
+    </section>
+    <section id="collection">
+      <div class="wrap">
+        <div class="shead rv">
+          <span class="lab">(02) The collection</span>
+          <h2>
+            __N__ originals. <em>Nothing rewritten,</em> nothing summarized.
+          </h2>
+        </div>
+        <div class="tools">
+          <span class="lab" id="count"></span
+          ><input
+            class="srch"
+            id="q"
+            type="search"
+            placeholder="Search: bubble, AI, risk, inflation…"
+            aria-label="Search"
+          />
+        </div>
+        <div class="pills" id="pills"></div>
+        <div class="ahead" id="ahead"></div>
+        <div class="grid" id="grid"></div>
+        <div class="lockrow">
+          <button class="big" onclick="toGate()">
+            <span>Unlock all __N__ documents</span><span>↑</span>
+          </button>
+        </div>
+        <div class="more">
+          <button class="big" id="more">
+            <span>Load more</span><span>↓</span>
+          </button>
+        </div>
+      </div>
+    </section>
+    <section id="authors">
+      <div class="wrap">
+        <div class="shead rv">
+          <span class="lab">(03) Authors</span>
+          <h2>__NL__ people who wrote down <em>how they think.</em></h2>
+        </div>
+        <div id="aus" class="aus rv"></div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="wrap">
+        <div class="lab" style="display: flex; justify-content: space-between">
+          <span>An index of links</span
+          ><a href="#gate">Access ↗</a>
+        </div>
+        <div class="wm">Letter Archive</div>
+        <p>
+          Nothing is hosted here. Every document opens on its author's or
+          publisher's own website. Cover designs are original artwork made for
+          this index and are not official covers. Not affiliated with any person
+          or company listed.
+        </p>
+      </div>
+    </footer>
+    <script>
+      const IMG = {},
+        CFG = __CFG__,
+        D = __D__,
+        L = __L__,
+        FEAT = __FEAT__,
+        PAL = __PAL__;
+      /*SHARED*/
+      const LM = Object.fromEntries(L.map((l) => [l.k, l]));
+      const cv = (d) => {
+        const l = LM[d.w],
+          p = PAL[d.w];
+        return cover({
+          top: l.n.split(" ").pop(),
+          big: d.t,
+          year: /^\d{4} Letter/.test(d.t) ? d.y : 0,
+          foot: l.r,
+          pal: p[hash(d.u) % p.length],
+          seed: d.u,
+        });
+      };
+      const tile = (d) =>
+        `<a class="tile" href="${d.u}" target="_blank" rel="noopener">${cv(d)}<span class="n">${esc(d.t)}</span><span class="m">${LM[d.w].n}${d.y ? " · " + d.y : ""}</span></a>`;
+      // interleave authors so the wall looks varied
+      const by = {};
+      D.forEach((d) => (by[d.w] = by[d.w] || []).push(d));
+      Object.values(by).forEach((a) => a.sort((x, y) => y.y - x.y));
+      const MIX = [];
+      for (let i = 0, more = true; more; i++) {
+        more = false;
+        for (const l of L) {
+          const a = by[l.k] || [];
+          if (a[i]) {
+            MIX.push(a[i]);
+            more = true;
+          }
+        }
+      }
+      let cur = "all",
+        shown = 36;
+      function list() {
+        const q = $("#q").value.toLowerCase().trim();
+        let r = cur === "all" ? MIX : by[cur];
+        if (q)
+          r = r.filter(
+            (d) =>
+              d.t.toLowerCase().includes(q) ||
+              LM[d.w].n.toLowerCase().includes(q),
+          );
+        return r;
+      }
+      function render() {
+        const r = list(),
+          n = unlocked ? shown : 12;
+        $("#grid").innerHTML =
+          r.slice(0, n).map(tile).join("") ||
+          '<p style="grid-column:1/-1;color:var(--mut);padding:40px 0">Nothing found.</p>';
+        const A = $("#ahead");
+        if (cur === "all") A.classList.remove("on");
+        else {
+          const l = LM[cur],
+            ys = by[cur].filter((d) => d.y).map((d) => d.y);
+          A.classList.add("on");
+          A.innerHTML =
+            (IMG[cur]
+              ? `<img src="img/${cur}.jpg" alt="">`
+              : '<div class="ph"></div>') +
+            `<div><span class="lab">${l.r} · source: ${l.s}</span><h3>${l.n}</h3><p>${by[cur].length} documents${ys.length ? ", " + Math.min(...ys) + "–" + Math.max(...ys) : ""}</p></div>`;
+        }
+        $("#count").textContent =
+          r.length.toLocaleString("en-US") +
+          " documents" +
+          (cur === "all" ? " · " + L.length + " authors" : " · " + LM[cur].n);
+        $("#more").parentNode.style.visibility =
+          r.length > n ? "visible" : "hidden";
+      }
+      window.onUnlock = render;
+      $("#pills").innerHTML =
+        '<button class="pill on" data-k="all">All</button>' +
+        L.map(
+          (l) =>
+            `<button class="pill" data-k="${l.k}">${l.n}<sup>${(by[l.k] || []).length}</sup></button>`,
+        ).join("");
+      function pick(k) {
+        cur = k;
+        shown = 36;
+        document
+          .querySelectorAll(".pill")
+          .forEach((c) => c.classList.toggle("on", c.dataset.k === k));
+        render();
+      }
+      $("#pills").onclick = (e) => {
+        const b = e.target.closest(".pill");
+        if (b) pick(b.dataset.k);
+      };
+      $("#q").oninput = () => {
+        shown = 36;
+        render();
+      };
+      $("#more").onclick = () => {
+        shown += 36;
+        render();
+      };
+      $("#feat").innerHTML = FEAT.map((u) =>
+        tile(D.find((d) => d.u === u)),
+      ).join("");
+      $("#aus").innerHTML = L.map(
+        (l, i) =>
+          `<button class="au" data-k="${l.k}">${
+            IMG[l.k]
+              ? `<img loading="lazy" src="img/${l.k}.jpg" alt="${l.n}">`
+              : `<span class="mono">${l.n
+                  .split(" ")
+                  .map((w) => w[0])
+                  .join("")}</span>`
+          }<span class="t lab"><span>${String(i + 1).padStart(2, "0")}</span><span>${(by[l.k] || []).length} docs</span></span><span class="b"><span class="nm">${l.n}</span><span class="ro lab">${l.r}</span></span></button>`,
+      ).join("");
+
+      $("#aus").onclick = (e) => {
+        const b = e.target.closest(".au");
+        if (b) {
+          pick(b.dataset.k);
+          $("#collection").scrollIntoView({ behavior: "smooth" });
+        }
+      };
+      $("#mq").innerHTML = L.map((l) => `<span>${l.n}</span>`)
+        .join("")
+        .repeat(2);
+      // floating covers in the hero
+      const SP = [
+        [3, 16, 150, -14, 22],
+        [19, 9, 112, 9, -18],
+        [37, 13, 96, -6, 14, 1],
+        [56, 7, 124, 12, -20],
+        [75, 12, 104, -10, 18, 1],
+        [90, 20, 138, 15, -24, 1],
+        [46, 34, 84, 7, 16, 1],
+        [66, 30, 92, -13, -12, 1],
+      ];
+      const PT = { 2: "buffett", 4: "altman", 7: "vitalik" };
+      $("#float").innerHTML = SP.map((s, i) => {
+        const d = MIX[(i * 7 + 3) % MIX.length];
+        if (PT[i] && IMG[PT[i]])
+          return `<div class="fc pt hm" style="left:${s[0]}%;top:${s[1]}%;--w:${s[2]}px;--rot:${s[3]}deg;--ry:0deg;--d:${5 + (i % 4)}s;--dl:${-i * 1.3}s"><img src="img/${PT[i]}.jpg" alt=""><span>${LM[PT[i]].n}</span></div>`;
+        return `<div class="fc${s[5] ? " hm" : ""}" style="left:${s[0]}%;top:${s[1]}%;--w:${s[2]}px;--rot:${s[3]}deg;--ry:${s[4]}deg;--d:${5 + (i % 4)}s;--dl:${-i * 1.3}s">${cv(d)}</div>`;
+      }).join("");
+      render();
+      boot();
+    </script>
+  </body>
+</html>

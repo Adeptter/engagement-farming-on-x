@@ -1,0 +1,755 @@
+{
+  "C": [
+    {
+      "s": "MIT",
+      "t": "Finance Theory I",
+      "b": "Andrew Lo",
+      "c": "Finance",
+      "u": "https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/"
+    },
+    {
+      "s": "MIT",
+      "t": "Finance Theory II",
+      "b": "Dirk Jenter, Katharina Lewellen",
+      "c": "Finance",
+      "u": "https://ocw.mit.edu/courses/15-402-finance-theory-ii-spring-2003/"
+    },
+    {
+      "s": "MIT",
+      "t": "Blockchain and Money",
+      "b": "Gary Gensler",
+      "c": "Crypto",
+      "u": "https://ocw.mit.edu/courses/15-s12-blockchain-and-money-fall-2018/"
+    },
+    {
+      "s": "MIT",
+      "t": "Topics in Mathematics with Applications in Finance",
+      "b": "Kempthorne, Lee, Strela, Xia",
+      "c": "Quant",
+      "u": "https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/"
+    },
+    {
+      "s": "MIT",
+      "t": "Investments",
+      "b": "Jiang Wang",
+      "c": "Finance",
+      "u": "https://ocw.mit.edu/courses/15-433-investments-spring-2003/"
+    },
+    {
+      "s": "MIT",
+      "t": "Principles of Macroeconomics",
+      "b": "Ricardo Caballero",
+      "c": "Economics",
+      "u": "https://ocw.mit.edu/courses/14-02-principles-of-macroeconomics-spring-2023/"
+    },
+    {
+      "s": "MIT",
+      "t": "Financial Accounting",
+      "b": "Sugata Roychowdhury",
+      "c": "Accounting",
+      "u": "https://ocw.mit.edu/courses/15-501-introduction-to-financial-and-managerial-accounting-spring-2004/"
+    },
+    {
+      "s": "MIT",
+      "t": "Introduction to Probability",
+      "b": "John Tsitsiklis",
+      "c": "Quant",
+      "u": "https://ocw.mit.edu/courses/res-6-012-introduction-to-probability-spring-2018/"
+    },
+    {
+      "s": "MIT",
+      "t": "Poker Theory and Analytics",
+      "b": "Kevin Desmond",
+      "c": "Quant",
+      "u": "https://ocw.mit.edu/courses/15-s50-poker-theory-and-analytics-january-iap-2015/"
+    },
+    {
+      "s": "MIT",
+      "t": "How to Develop Breakthrough Products and Services",
+      "b": "Eric von Hippel",
+      "c": "Business",
+      "u": "https://ocw.mit.edu/courses/15-356-how-to-develop-breakthrough-products-and-services-spring-2012/"
+    },
+    {
+      "s": "MIT",
+      "t": "Introduction to Deep Learning (6.S191)",
+      "b": "Alexander Amini",
+      "c": "AI",
+      "u": "https://introtodeeplearning.com/"
+    },
+    {
+      "s": "MIT",
+      "t": "Introduction to Computer Science and Programming in Python",
+      "b": "Ana Bell",
+      "c": "Coding",
+      "u": "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/"
+    },
+    {
+      "s": "MIT",
+      "t": "Linear Algebra",
+      "b": "Gilbert Strang",
+      "c": "Quant",
+      "u": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/"
+    },
+    {
+      "s": "MIT",
+      "t": "Artificial Intelligence",
+      "b": "Patrick Winston",
+      "c": "AI",
+      "u": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/"
+    },
+    {
+      "s": "MIT",
+      "t": "Machine Learning for Healthcare",
+      "b": "David Sontag, Peter Szolovits",
+      "c": "AI",
+      "u": "https://ocw.mit.edu/courses/6-s897-machine-learning-for-healthcare-spring-2019/"
+    },
+    {
+      "s": "MIT",
+      "t": "Energy Economics",
+      "b": "Paul Joskow",
+      "c": "Economics",
+      "u": "https://ocw.mit.edu/courses/14-44-energy-economics-spring-2007/"
+    },
+    {
+      "s": "MIT",
+      "t": "Real Estate Finance and Investment",
+      "b": "David Geltner",
+      "c": "Finance",
+      "u": "https://ocw.mit.edu/courses/11-431j-real-estate-finance-and-investment-fall-2006/"
+    },
+    {
+      "s": "MIT",
+      "t": "Entrepreneurial Finance",
+      "b": "Antoinette Schoar",
+      "c": "Finance",
+      "u": "https://ocw.mit.edu/courses/15-431-entrepreneurial-finance-spring-2011/"
+    },
+    {
+      "s": "Yale",
+      "t": "Financial Markets (2011)",
+      "b": "Robert Shiller",
+      "c": "Finance",
+      "u": "https://oyc.yale.edu/economics/econ-252"
+    },
+    {
+      "s": "Yale",
+      "t": "Financial Theory",
+      "b": "John Geanakoplos",
+      "c": "Finance",
+      "u": "https://oyc.yale.edu/economics/econ-251"
+    },
+    {
+      "s": "Yale",
+      "t": "Game Theory",
+      "b": "Ben Polak",
+      "c": "Economics",
+      "u": "https://oyc.yale.edu/economics/econ-159"
+    },
+    {
+      "s": "Yale",
+      "t": "Capitalism: Success, Crisis, and Reform",
+      "b": "Douglas Rae",
+      "c": "Economics",
+      "u": "https://oyc.yale.edu/political-science/plsc-270"
+    },
+    {
+      "s": "Stanford",
+      "t": "CS229: Machine Learning",
+      "b": "Andrew Ng",
+      "c": "AI",
+      "u": "https://cs229.stanford.edu/"
+    },
+    {
+      "s": "Stanford",
+      "t": "CS224N: Natural Language Processing with Deep Learning",
+      "b": "Christopher Manning",
+      "c": "AI",
+      "u": "https://web.stanford.edu/class/cs224n/"
+    },
+    {
+      "s": "Stanford",
+      "t": "CS231n: Deep Learning for Computer Vision",
+      "b": "Fei-Fei Li",
+      "c": "AI",
+      "u": "https://cs231n.stanford.edu/"
+    },
+    {
+      "s": "Stanford",
+      "t": "CS25: Transformers United",
+      "b": "Div Garg and others",
+      "c": "AI",
+      "u": "https://web.stanford.edu/class/cs25/"
+    },
+    {
+      "s": "Stanford",
+      "t": "CS336: Language Modeling from Scratch",
+      "b": "Percy Liang, Tatsunori Hashimoto",
+      "c": "AI",
+      "u": "https://stanford-cs336.github.io/"
+    },
+    {
+      "s": "Stanford",
+      "t": "CS234: Reinforcement Learning",
+      "b": "Emma Brunskill",
+      "c": "AI",
+      "u": "https://web.stanford.edu/class/cs234/"
+    },
+    {
+      "s": "Stanford",
+      "t": "CS251: Cryptocurrencies and Blockchain Technologies",
+      "b": "Dan Boneh",
+      "c": "Crypto",
+      "u": "https://cs251.stanford.edu/"
+    },
+    {
+      "s": "Harvard",
+      "t": "CS50: Introduction to Computer Science",
+      "b": "David Malan",
+      "c": "Coding",
+      "u": "https://cs50.harvard.edu/x/"
+    },
+    {
+      "s": "Harvard",
+      "t": "CS50's Introduction to AI with Python",
+      "b": "Brian Yu",
+      "c": "AI",
+      "u": "https://cs50.harvard.edu/ai/"
+    },
+    {
+      "s": "Harvard",
+      "t": "CS50's Introduction to Programming with Python",
+      "b": "David Malan",
+      "c": "Coding",
+      "u": "https://cs50.harvard.edu/python/"
+    },
+    {
+      "s": "Harvard",
+      "t": "CS50 for Business Professionals",
+      "b": "David Malan",
+      "c": "Business",
+      "u": "https://cs50.harvard.edu/business/"
+    },
+    {
+      "s": "Harvard",
+      "t": "CS50's Introduction to Databases with SQL",
+      "b": "Carter Zenke",
+      "c": "Coding",
+      "u": "https://cs50.harvard.edu/sql/"
+    },
+    {
+      "s": "Harvard",
+      "t": "Justice",
+      "b": "Michael Sandel",
+      "c": "Economics",
+      "u": "https://pll.harvard.edu/course/justice"
+    },
+    {
+      "s": "NYU Stern",
+      "t": "Valuation",
+      "b": "Aswath Damodaran",
+      "c": "Finance",
+      "u": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/webcastvalonline.htm"
+    },
+    {
+      "s": "NYU Stern",
+      "t": "Corporate Finance",
+      "b": "Aswath Damodaran",
+      "c": "Finance",
+      "u": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/webcastcfonline.htm"
+    },
+    {
+      "s": "NYU Stern",
+      "t": "Investment Philosophies",
+      "b": "Aswath Damodaran",
+      "c": "Finance",
+      "u": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/webcastinvphil.htm"
+    },
+    {
+      "s": "NYU Stern",
+      "t": "Accounting 101",
+      "b": "Aswath Damodaran",
+      "c": "Accounting",
+      "u": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/webcastacctg.htm"
+    },
+    {
+      "s": "NYU Stern",
+      "t": "Foundations of Finance",
+      "b": "Aswath Damodaran",
+      "c": "Finance",
+      "u": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/webcastfoundationsonline.htm"
+    },
+    {
+      "s": "Princeton",
+      "t": "Bitcoin and Cryptocurrency Technologies",
+      "b": "Arvind Narayanan",
+      "c": "Crypto",
+      "u": "https://bitcoinbook.cs.princeton.edu/"
+    },
+    {
+      "s": "Berkeley",
+      "t": "CS188: Introduction to Artificial Intelligence",
+      "b": "Berkeley faculty",
+      "c": "AI",
+      "u": "https://inst.eecs.berkeley.edu/~cs188/"
+    },
+    {
+      "s": "Berkeley",
+      "t": "CS285: Deep Reinforcement Learning",
+      "b": "Sergey Levine",
+      "c": "AI",
+      "u": "https://rail.eecs.berkeley.edu/deeprlcourse/"
+    },
+    {
+      "s": "Berkeley",
+      "t": "Large Language Model Agents",
+      "b": "Dawn Song",
+      "c": "AI",
+      "u": "https://llmagents-learning.org/f24"
+    },
+    {
+      "s": "Berkeley",
+      "t": "Full Stack Deep Learning",
+      "b": "Josh Tobin, Sergey Karayev",
+      "c": "AI",
+      "u": "https://fullstackdeeplearning.com/"
+    },
+    {
+      "s": "Carnegie Mellon",
+      "t": "11-785: Introduction to Deep Learning",
+      "b": "Bhiksha Raj",
+      "c": "AI",
+      "u": "https://deeplearning.cs.cmu.edu/"
+    },
+    {
+      "s": "Caltech",
+      "t": "Learning from Data",
+      "b": "Yaser Abu-Mostafa",
+      "c": "AI",
+      "u": "https://work.caltech.edu/telecourse"
+    },
+    {
+      "s": "Khan Academy",
+      "t": "Finance and Capital Markets",
+      "b": "Sal Khan",
+      "c": "Finance",
+      "u": "https://www.khanacademy.org/economics-finance-domain/core-finance"
+    },
+    {
+      "s": "Khan Academy",
+      "t": "Macroeconomics",
+      "b": "Sal Khan",
+      "c": "Economics",
+      "u": "https://www.khanacademy.org/economics-finance-domain/macroeconomics"
+    },
+    {
+      "s": "Khan Academy",
+      "t": "Personal Finance",
+      "b": "Khan Academy",
+      "c": "Finance",
+      "u": "https://www.khanacademy.org/college-careers-more/personal-finance"
+    },
+    {
+      "s": "Andrej Karpathy",
+      "t": "Neural Networks: Zero to Hero",
+      "b": "Andrej Karpathy",
+      "c": "AI",
+      "u": "https://karpathy.ai/zero-to-hero.html"
+    },
+    {
+      "s": "fast.ai",
+      "t": "Practical Deep Learning for Coders",
+      "b": "Jeremy Howard",
+      "c": "AI",
+      "u": "https://course.fast.ai/"
+    },
+    {
+      "s": "Google",
+      "t": "Machine Learning Crash Course",
+      "b": "Google",
+      "c": "AI",
+      "u": "https://developers.google.com/machine-learning/crash-course"
+    },
+    {
+      "s": "Google",
+      "t": "Generative AI Learning Path",
+      "b": "Google Cloud",
+      "c": "AI",
+      "u": "https://www.cloudskillsboost.google/paths/118"
+    },
+    {
+      "s": "Hugging Face",
+      "t": "LLM Course",
+      "b": "Hugging Face",
+      "c": "AI",
+      "u": "https://huggingface.co/learn/llm-course"
+    },
+    {
+      "s": "Hugging Face",
+      "t": "AI Agents Course",
+      "b": "Hugging Face",
+      "c": "AI",
+      "u": "https://huggingface.co/learn/agents-course"
+    },
+    {
+      "s": "Anthropic",
+      "t": "Anthropic Courses (API, prompt engineering, tool use)",
+      "b": "Anthropic",
+      "c": "AI",
+      "u": "https://github.com/anthropics/courses"
+    },
+    {
+      "s": "Anthropic",
+      "t": "Anthropic Academy",
+      "b": "Anthropic",
+      "c": "AI",
+      "u": "https://www.anthropic.com/learn"
+    },
+    {
+      "s": "OpenAI",
+      "t": "OpenAI Academy",
+      "b": "OpenAI",
+      "c": "AI",
+      "u": "https://academy.openai.com/"
+    },
+    {
+      "s": "DeepLearning.AI",
+      "t": "Short Courses",
+      "b": "Andrew Ng and partners",
+      "c": "AI",
+      "u": "https://www.deeplearning.ai/short-courses/"
+    },
+    {
+      "s": "DeepLearning.AI",
+      "t": "AI for Everyone",
+      "b": "Andrew Ng",
+      "c": "AI",
+      "u": "https://www.deeplearning.ai/courses/ai-for-everyone/"
+    },
+    {
+      "s": "Microsoft",
+      "t": "Generative AI for Beginners",
+      "b": "Microsoft",
+      "c": "AI",
+      "u": "https://github.com/microsoft/generative-ai-for-beginners"
+    },
+    {
+      "s": "Microsoft",
+      "t": "AI Agents for Beginners",
+      "b": "Microsoft",
+      "c": "AI",
+      "u": "https://github.com/microsoft/ai-agents-for-beginners"
+    },
+    {
+      "s": "Microsoft",
+      "t": "ML for Beginners",
+      "b": "Microsoft",
+      "c": "AI",
+      "u": "https://github.com/microsoft/ML-For-Beginners"
+    },
+    {
+      "s": "DeepMind x UCL",
+      "t": "Reinforcement Learning Lecture Series",
+      "b": "David Silver",
+      "c": "AI",
+      "u": "https://www.davidsilver.uk/teaching/"
+    },
+    {
+      "s": "Federal Reserve",
+      "t": "Fed Education: Economics and Personal Finance",
+      "b": "Federal Reserve",
+      "c": "Economics",
+      "u": "https://www.federalreserveeducation.org/"
+    },
+    {
+      "s": "SEC",
+      "t": "Investor.gov: Introduction to Investing",
+      "b": "US SEC",
+      "c": "Finance",
+      "u": "https://www.investor.gov/introduction-investing"
+    },
+    {
+      "s": "CFA Institute",
+      "t": "Investment Foundations Certificate",
+      "b": "CFA Institute",
+      "c": "Finance",
+      "u": "https://www.cfainstitute.org/programs/investment-foundations-certificate"
+    },
+    {
+      "s": "Y Combinator",
+      "t": "Startup School",
+      "b": "Y Combinator",
+      "c": "Business",
+      "u": "https://www.startupschool.org/"
+    },
+    {
+      "s": "Ethereum",
+      "t": "Ethereum Learn Hub",
+      "b": "Ethereum Foundation",
+      "c": "Crypto",
+      "u": "https://ethereum.org/en/learn/"
+    },
+    {
+      "s": "Columbia",
+      "t": "Lectures on Foundations of Blockchains",
+      "b": "Tim Roughgarden",
+      "c": "Crypto",
+      "u": "https://timroughgarden.github.io/fob21/"
+    },
+    {
+      "s": "Wharton",
+      "t": "Introduction to Corporate Finance",
+      "b": "Michael Roberts",
+      "c": "Finance",
+      "u": "https://www.coursera.org/learn/wharton-finance"
+    },
+    {
+      "s": "Yale",
+      "t": "Financial Markets (Coursera)",
+      "b": "Robert Shiller",
+      "c": "Finance",
+      "u": "https://www.coursera.org/learn/financial-markets-global"
+    },
+    {
+      "s": "Michigan",
+      "t": "Python for Everybody",
+      "b": "Charles Severance",
+      "c": "Coding",
+      "u": "https://www.py4e.com/"
+    },
+    {
+      "s": "Stanford",
+      "t": "Statistical Learning with Python",
+      "b": "Hastie, Tibshirani",
+      "c": "Quant",
+      "u": "https://www.statlearning.com/"
+    },
+    {
+      "s": "MIT",
+      "t": "Missing Semester of Your CS Education",
+      "b": "MIT CSAIL",
+      "c": "Coding",
+      "u": "https://missing.csail.mit.edu/"
+    }
+  ],
+  "CATS": [
+    "Finance",
+    "AI",
+    "Quant",
+    "Crypto",
+    "Economics",
+    "Coding",
+    "Business",
+    "Accounting"
+  ],
+  "TR": [
+    {
+      "n": "The analyst",
+      "c": [
+        "Accounting 101",
+        "Finance Theory I",
+        "Corporate Finance",
+        "Valuation",
+        "Investment Philosophies"
+      ]
+    },
+    {
+      "n": "The quant",
+      "c": [
+        "Introduction to Probability",
+        "Linear Algebra",
+        "Topics in Mathematics with Applications in Finance",
+        "Statistical Learning with Python",
+        "Poker Theory and Analytics"
+      ]
+    },
+    {
+      "n": "The AI builder",
+      "c": [
+        "CS50's Introduction to Programming with Python",
+        "Neural Networks: Zero to Hero",
+        "CS229: Machine Learning",
+        "CS336: Language Modeling from Scratch",
+        "Large Language Model Agents"
+      ]
+    },
+    {
+      "n": "The crypto native",
+      "c": [
+        "Financial Markets (2011)",
+        "Blockchain and Money",
+        "Bitcoin and Cryptocurrency Technologies",
+        "CS251: Cryptocurrencies and Blockchain Technologies",
+        "Lectures on Foundations of Blockchains"
+      ]
+    }
+  ],
+  "PAL": {
+    "MIT": [
+      [
+        "#a31f34",
+        "#fff5e6",
+        "#7a1626"
+      ],
+      [
+        "#8a8b8c",
+        "#1a1a1a",
+        "#a31f34"
+      ],
+      [
+        "#1a1a1a",
+        "#fff5e6",
+        "#a31f34"
+      ]
+    ],
+    "Yale": [
+      [
+        "#00356b",
+        "#f4f0e4",
+        "#286dc0"
+      ],
+      [
+        "#f4f0e4",
+        "#00356b",
+        "#bfd3ea"
+      ]
+    ],
+    "Stanford": [
+      [
+        "#8c1515",
+        "#fdf6ec",
+        "#b83a4b"
+      ],
+      [
+        "#2e2d29",
+        "#fdf6ec",
+        "#8c1515"
+      ],
+      [
+        "#d2c295",
+        "#2e2d29",
+        "#8c1515"
+      ]
+    ],
+    "Harvard": [
+      [
+        "#a51c30",
+        "#ffffff",
+        "#1e1e1e"
+      ],
+      [
+        "#1e1e1e",
+        "#ffffff",
+        "#a51c30"
+      ]
+    ],
+    "NYU Stern": [
+      [
+        "#57068c",
+        "#f7f0ff",
+        "#8900e1"
+      ],
+      [
+        "#f7f0ff",
+        "#57068c",
+        "#d9b8f5"
+      ]
+    ],
+    "Berkeley": [
+      [
+        "#003262",
+        "#fdb515",
+        "#3b7ea1"
+      ],
+      [
+        "#fdb515",
+        "#003262",
+        "#ffd76a"
+      ]
+    ],
+    "Princeton": [
+      [
+        "#e77500",
+        "#121212",
+        "#ff9a2e"
+      ]
+    ],
+    "Khan Academy": [
+      [
+        "#14bf96",
+        "#0b2b26",
+        "#0f9e7c"
+      ]
+    ],
+    "Google": [
+      [
+        "#f8f9fa",
+        "#202124",
+        "#4285f4"
+      ]
+    ],
+    "Anthropic": [
+      [
+        "#d9a37f",
+        "#1f1b16",
+        "#c98a62"
+      ]
+    ],
+    "OpenAI": [
+      [
+        "#0d0d0d",
+        "#f5f5f5",
+        "#10a37f"
+      ]
+    ],
+    "Microsoft": [
+      [
+        "#243a5e",
+        "#ffffff",
+        "#50e6ff"
+      ]
+    ],
+    "Hugging Face": [
+      [
+        "#ffd21e",
+        "#1a1a1a",
+        "#ff9d00"
+      ]
+    ],
+    "DeepLearning.AI": [
+      [
+        "#f65b66",
+        "#1a1a1a",
+        "#ff8b93"
+      ]
+    ],
+    "_": [
+      [
+        "#382416",
+        "#ffedd7",
+        "#dc5000"
+      ],
+      [
+        "#ffedd7",
+        "#100904",
+        "#e7c9a5"
+      ],
+      [
+        "#dc5000",
+        "#100904",
+        "#ff7a2e"
+      ],
+      [
+        "#6c5f51",
+        "#ffedd7",
+        "#382416"
+      ],
+      [
+        "#1d3b34",
+        "#ffedd7",
+        "#2f6a5c"
+      ]
+    ]
+  }
+}
